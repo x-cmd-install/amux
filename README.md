@@ -37,7 +37,7 @@ Total: **218,312** lines of code across **1412** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 169 · **Forks**: 4 · **Open issues**: 4 · **Contributors**: 2
+- **Stars**: 170 · **Forks**: 4 · **Open issues**: 4 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **218,312** lines of code across **1412** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-06 | 1 | 75 | 2 | 1 | 0 | 90 |
-| 90d | 2026-09-06 | 1 | 172 | 2 | 1 | 0 | 252 |
-| last180d | 2026-06-08 | 2 | 515 | 4 | 1 | 2 | 716 |
-| 360d | 2025-12-10 | 21 | 779 | 4 | 2 | 2 | 1113 |
-| last720d | 2024-12-15 | 21 | 779 | 4 | 2 | 2 | 1129 |
+| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 75 | 2 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 172 | 2 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 2 | 474 | 4 | 1 | 2 | 0 |
+| 360d | 2025-12-11 | 21 | 779 | 4 | 2 | 2 | 0 |
+| last720d | 2024-12-16 | 21 | 779 | 4 | 2 | 2 | 1129 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for amux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:11:10Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:44:18Z._
