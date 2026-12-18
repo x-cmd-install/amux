@@ -47,12 +47,12 @@ Total: **218,312** lines of code across **1412** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-18 | 1 | 0 | 2 | 1 | 0 | 15 |
-| 90d | 2026-09-18 | 1 | 172 | 2 | 1 | 0 | 250 |
-| last180d | 2026-06-20 | 2 | 266 | 4 | 1 | 1 | 437 |
-| 360d | 2025-12-22 | 21 | 779 | 4 | 2 | 2 | 1113 |
-| last720d | 2024-12-27 | 21 | 779 | 4 | 2 | 2 | 1129 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-19 | 1 | 0 | 2 | 1 | 0 | 15 |
+| 90d | 2026-09-19 | 1 | 172 | 2 | 1 | 0 | 250 |
+| last180d | 2026-06-21 | 2 | 253 | 4 | 1 | 1 | 437 |
+| 360d | 2025-12-23 | 21 | 779 | 4 | 2 | 2 | 1113 |
+| last720d | 2024-12-28 | 21 | 779 | 4 | 2 | 2 | 1129 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for amux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:24:37Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:50Z._
