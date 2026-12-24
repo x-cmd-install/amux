@@ -14,11 +14,11 @@ x install amux
 
 ## Code insight
 
-Total: **218,312** lines of code across **1412** files in the top 5 languages.
+Total: **218,381** lines of code across **1450** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 214,344 | 33,421 | 26,180 | 1396 |
+| Go | 214,413 | 33,412 | 26,227 | 1434 |
 | Json | 2,168 | 0 | 0 | 2 |
 | Python | 817 | 53 | 44 | 2 |
 | Sh | 518 | 157 | 101 | 11 |
@@ -32,7 +32,7 @@ Total: **218,312** lines of code across **1412** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.21` (2026-11-03)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **218,312** lines of code across **1412** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 779 · **Open PRs**: 4 · **Closed issues**: 2 · **Open issues**: 2 · **Commits**: 1129
+- **Releases**: 21 · **Merged PRs**: 779 · **Open PRs**: 4 · **Closed issues**: 2 · **Open issues**: 2 · **Commits**: 1134
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 1 | 0 | 2 | 1 | 0 | 15 |
-| 90d | 2026-09-24 | 1 | 164 | 2 | 1 | 0 | 183 |
-| last180d | 2026-06-26 | 2 | 253 | 4 | 1 | 1 | 437 |
-| 360d | 2025-12-28 | 21 | 779 | 4 | 2 | 2 | 1077 |
-| last720d | 2025-01-02 | 21 | 779 | 4 | 2 | 2 | 1129 |
+| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-25 | 1 | 0 | 2 | 1 | 0 | 20 |
+| 90d | 2026-09-25 | 1 | 164 | 2 | 1 | 0 | 188 |
+| last180d | 2026-06-27 | 2 | 253 | 4 | 1 | 1 | 442 |
+| 360d | 2025-12-29 | 21 | 779 | 4 | 2 | 2 | 1082 |
+| last720d | 2025-01-03 | 21 | 779 | 4 | 2 | 2 | 1134 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for amux lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:07:37Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:31Z._
