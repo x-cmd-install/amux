@@ -10,3 +10,15 @@
     - dominiquini@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: amux-bin
+  binname: amux-bin
+  visiblename: amux-bin
+  version: 0.0.21
+  origversion: 0.0.21-1
+  status: unique
+  summary: TUI for easily running parallel coding agents
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
